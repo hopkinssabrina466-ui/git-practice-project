@@ -6,5 +6,7 @@ body {
 }
 
 h1 {
-    color: green;
+  background-color: lightblue;
+  border: 2px solid #333;
+  padding: 10px;
 }
