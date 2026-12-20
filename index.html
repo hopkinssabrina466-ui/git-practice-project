@@ -10,42 +10,60 @@
 <body>
     <header class="site-header">
         <div class="container header-content">
-            <a class="site-name" href="#home">Sabrina</a>
+            <a class="site-name" href="#top" aria-label="Sabrina profile home">Sabrina</a>
             <nav aria-label="Main navigation">
                 <a href="#about">About</a>
                 <a href="#profile">Profile</a>
-                <a href="#learning">Learning journey</a>
+                <a href="#goals">Goals</a>
             </nav>
         </div>
     </header>
 
-    <main class="container" id="home">
-        <section class="intro" aria-labelledby="page-title">
-            <p class="eyebrow">Personal profile</p>
-            <h1 id="page-title">Hello, I'm Sabrina.</h1>
-            <p class="intro-copy">I'm learning how to build for the web and use Git and GitHub to share my work.</p>
-            <a class="button" href="#about">Get to know me</a>
-        </section>
+    <main id="top">
+        <div class="container">
+            <section class="intro" aria-labelledby="page-title">
+                <div class="intro-copy">
+                    <p class="eyebrow">Personal profile</p>
+                    <h1 id="page-title">Hello, I'm Sabrina.</h1>
+                    <p class="lead">I'm a beginner web developer learning how to create clear websites and manage projects with Git and GitHub.</p>
+                    <a class="button" href="#about">Learn about me</a>
+                </div>
+                <div class="profile-mark" aria-label="Initial S">S</div>
+            </section>
 
-        <section class="content-card" id="about" aria-labelledby="about-title">
-            <h2 id="about-title">A little about me</h2>
-            <p>I'm exploring how websites are made, how servers process requests, and how version control helps people work together. This page is a place to share what I'm learning as I go.</p>
-        </section>
+            <section class="content-card" id="about" aria-labelledby="about-title">
+                <h2 id="about-title">About me</h2>
+                <p>I enjoy turning simple ideas into useful web pages. I'm currently building my skills in HTML and CSS while learning how version control helps people keep track of changes and collaborate.</p>
+            </section>
 
-        <section class="content-card profile-card" id="profile" aria-labelledby="profile-title">
-            <div class="profile-mark" aria-hidden="true">S</div>
-            <div>
-                <h2 id="profile-title">My profile</h2>
-                <p><strong>Name:</strong> Sabrina</p>
-                <p><strong>Currently learning:</strong> Git, GitHub, and web development</p>
-            </div>
-        </section>
+            <section class="content-card" id="profile" aria-labelledby="profile-title">
+                <h2 id="profile-title">Profile</h2>
+                <dl class="profile-list">
+                    <div>
+                        <dt>Name</dt>
+                        <dd>Sabrina</dd>
+                    </div>
+                    <div>
+                        <dt>Focus</dt>
+                        <dd>Web development</dd>
+                    </div>
+                    <div>
+                        <dt>Tools</dt>
+                        <dd>HTML, CSS, Git, and GitHub</dd>
+                    </div>
+                </dl>
+            </section>
 
-        <section class="content-card" id="learning" aria-labelledby="learning-title">
-            <h2 id="learning-title">My learning journey</h2>
-            <p>I'm practicing how to track changes with Git and host projects with GitHub. I'm also building my understanding of how teams plan work, break it into manageable steps, and improve projects over time.</p>
-            <a class="text-link" href="#home">Back to top <span aria-hidden="true">↑</span></a>
-        </section>
+            <section class="content-card" id="goals" aria-labelledby="goals-title">
+                <h2 id="goals-title">Current goals</h2>
+                <ul>
+                    <li>Practice writing clean and readable HTML.</li>
+                    <li>Create responsive layouts with CSS.</li>
+                    <li>Use Git commits and branches to track project changes.</li>
+                </ul>
+                <a class="text-link" href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
+            </section>
+        </div>
     </main>
 
     <footer class="site-footer">

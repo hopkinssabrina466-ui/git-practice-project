@@ -1,3 +1,3 @@
-This project is a simple personal profile webpage for Sabrina, created while learning Git, GitHub, and web development.
+This project is a simple personal profile webpage for Sabrina.
 
-The page includes a short introduction, a profile section, and a summary of Sabrina's learning journey. Its layout and styling are built with HTML and CSS.
+The webpage introduces Sabrina, provides a short biography and profile details, and lists current web development learning goals. It is built with beginner-friendly HTML and CSS and uses Git and GitHub for project practice.
